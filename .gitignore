@@ -426,3 +426,47 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+#MacOS
+.DS_Store
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Zowe
+zowe.config.json
+zowe.config.user.json
+.zowe/
+*.zowe.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*password*
+
+# Zowe CLI junto con sus scripts de automatización en Node.js
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# COBOL
+*.log
+*.lst
+*.spool
+output/
+build/
+bin/
+*.o
+*.exe
+*.so
+*.dylib
+
+# Archivos temporales y copias de seguridad
+*.tmp
+*.bak
+*.swp
+*~
