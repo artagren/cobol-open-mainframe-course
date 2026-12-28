@@ -1,0 +1,17 @@
+GnuCOBOL 3.2.0          HELLO.cobol          Mon Dec 28 2026 16:55:45  Page 0001
+
+LINE    PG/LN  A...B............................................................
+
+000001        *-----------------------
+000002        * Copyright Contributors to the COBOL Programming Course
+000003        * SPDX-License-Identifier: CC-BY-4.0
+000004        *-----------------------
+000005         IDENTIFICATION DIVISION.
+000006         PROGRAM-ID. HELLO.
+000007         PROCEDURE DIVISION.
+000008             DISPLAY 'HELLO WORLD!'.
+000009             GOBACK.
+
+
+0 warnings in compilation group
+0 errors in compilation group
