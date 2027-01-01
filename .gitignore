@@ -6,6 +6,7 @@
 Ejercicios/**
 !Ejercicios/**/
 !Ejercicios/**/*.*
+!Ejercicios/**/data/*
 
 # User-specific files
 *.rsuser

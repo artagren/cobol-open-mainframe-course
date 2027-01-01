@@ -29,7 +29,7 @@ Es un repo de aprendizaje, así que hay cosas mejorables.
 - [ ] Unidad 4: Testing
 
 ## Entorno
-Esta sección esta basada en la **_Unidad 1_** del curso. En esta unidad se explica principalmente como preparar el entorno para escribir código **<u>COBOL</u>**.
+Esta sección esta basada en la [_Unidad 1_](./Teoría/Unidad-1-getting-started/README.MD) del curso. En esta unidad se explica principalmente como preparar el entorno para escribir código **<u>COBOL</u>**.
 
 - **Editor:** Visual Studio Code
 - **Extensiones:**
@@ -39,3 +39,16 @@ Esta sección esta basada en la **_Unidad 1_** del curso. En esta unidad se expl
 
 - **Dónde se ejecuta el código utilizado:** El código es ejecutado en un mainframe z/OS remoto proporcionado por el curso, a través de _Zowe Explorer_.
 
+En mi caso he optado he optado por trabajar en local con [GnuCOBOL](https://gnucobol.sourceforge.io/).
+
+- **Editor:** Visual Studio Code
+- **Extensión:** COBOL de Bitlang
+- **Compilador:** [GnuCOBOL](https://gnucobol.sourceforge.io/)
+- **Ejecución:** en mi propio equipo, sin JCL ni Zowe
+   - **Ejemplo de compilación**: 
+    ```bash
+    cobc -x -o hello HELLO.cbl
+    ./hello
+    ```
+
+GnuCOBOL no es exactamente igual a lo que se utiliza en el curso, por lo cual algunos ejercicios han requerido adaptaciones. 
